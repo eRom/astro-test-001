@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vintage Drives - Fleet Collection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f9f506",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#23220f",
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#1c1c0d] dark:text-white overflow-x-hidden transition-colors duration-200">
+<!-- TopNavBar -->
+<div class="w-full border-b border-solid border-b-[#f4f4e6] dark:border-white/10 sticky top-0 z-50 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm">
+<div class="max-w-[1280px] mx-auto px-4 sm:px-10 py-3">
+<header class="flex items-center justify-between whitespace-nowrap">
+<div class="flex items-center gap-4 text-[#1c1c0d] dark:text-white">
+<div class="size-8 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">local_taxi</span>
+</div>
+<h2 class="text-[#1c1c0d] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Vintage Drives</h2>
+</div>
+<!-- Desktop Nav -->
+<div class="hidden md:flex flex-1 justify-end gap-8 items-center">
+<div class="flex items-center gap-9">
+<a class="text-[#1c1c0d] dark:text-gray-200 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Fleet</a>
+<a class="text-[#1c1c0d] dark:text-gray-200 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Experiences</a>
+<a class="text-[#1c1c0d] dark:text-gray-200 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">About</a>
+<a class="text-[#1c1c0d] dark:text-gray-200 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium leading-normal" href="#">Contact</a>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 bg-primary hover:bg-yellow-300 transition-colors text-[#1c1c0d] text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Book Now</span>
+</button>
+</div>
+<!-- Mobile Menu Icon -->
+<div class="md:hidden text-[#1c1c0d] dark:text-white cursor-pointer">
+<span class="material-symbols-outlined">menu</span>
+</div>
+</header>
+</div>
+</div>
+<!-- HeroSection -->
+<div class="w-full px-4 sm:px-10 py-5 flex justify-center">
+<div class="w-full max-w-[1280px] rounded-xl overflow-hidden relative min-h-[560px] flex flex-col items-center justify-center text-center p-8 bg-cover bg-center" data-alt="Cinematic wide shot of a classic vintage car driving on a coastal highway at sunset" style='background-image: linear-gradient(rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.6) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBaJNHCImZsEUyPYzKCHlyYWjz3byYXdl5xdPuMeFR8rluCkmedxriVnjMLnA--ncs4YDcyod3dHqUZUEjXFe5Ao6sYfZRa7pNlIzy7VNmXX0F0d4PYjE7x4ESFQakY35Lxv-ysiJW1EgglQg_OXQJqRs9VVTxRmBV1BZCUQey2R01_rnd_R5opCSw4bRdU8ZbtmDmA3HUYns7ghaGGjZChMpEbn2hQON5NsOydO9kbbDlnxeQySGL7M6b36E2zVU7BMlg4kwCCgEM");'>
+<div class="max-w-3xl flex flex-col gap-6 items-center animate-fade-in-up">
+<h1 class="text-white text-4xl md:text-6xl font-black leading-tight tracking-[-0.033em] drop-shadow-lg">
+                    Timeless Engineering. <br/> Unforgettable Journeys.
+                </h1>
+<h2 class="text-gray-200 text-base md:text-xl font-normal leading-relaxed max-w-xl drop-shadow-md">
+                    Experience the thrill of the past with our curated collection of vintage legends. From muscle to luxury, drive the dream.
+                </h2>
+<button class="flex mt-4 cursor-pointer items-center justify-center overflow-hidden rounded-full h-12 px-8 bg-primary hover:bg-yellow-300 transition-all transform hover:scale-105 text-[#1c1c0d] text-base font-bold leading-normal tracking-[0.015em]">
+<span>Book Your Drive</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Layout Container -->
+<div class="flex flex-1 justify-center py-5 px-4 sm:px-10">
+<div class="flex flex-col max-w-[1280px] w-full gap-8">
+<!-- Filters & Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-black/5 dark:border-white/10 pb-6">
+<div>
+<h2 class="text-[#1c1c0d] dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em] mb-4">Our Collection</h2>
+<div class="flex gap-3 flex-wrap">
+<button class="group flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#1c1c0d] text-white pl-5 pr-5 transition-all">
+<p class="text-sm font-medium leading-normal">All Eras</p>
+</button>
+<button class="group flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#f4f4e6] dark:bg-white/10 hover:bg-primary/20 dark:hover:bg-primary/20 pl-5 pr-5 transition-all">
+<p class="text-[#1c1c0d] dark:text-gray-200 text-sm font-medium leading-normal">1950s</p>
+</button>
+<button class="group flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#f4f4e6] dark:bg-white/10 hover:bg-primary/20 dark:hover:bg-primary/20 pl-5 pr-5 transition-all">
+<p class="text-[#1c1c0d] dark:text-gray-200 text-sm font-medium leading-normal">1960s</p>
+</button>
+<button class="group flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#f4f4e6] dark:bg-white/10 hover:bg-primary/20 dark:hover:bg-primary/20 pl-5 pr-5 transition-all">
+<p class="text-[#1c1c0d] dark:text-gray-200 text-sm font-medium leading-normal">1970s</p>
+</button>
+<button class="group flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#f4f4e6] dark:bg-white/10 hover:bg-primary/20 dark:hover:bg-primary/20 pl-5 pr-5 transition-all">
+<p class="text-[#1c1c0d] dark:text-gray-200 text-sm font-medium leading-normal">Convertible</p>
+</button>
+<button class="group flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-[#f4f4e6] dark:bg-white/10 hover:bg-primary/20 dark:hover:bg-primary/20 pl-5 pr-5 transition-all">
+<p class="text-[#1c1c0d] dark:text-gray-200 text-sm font-medium leading-normal">Muscle</p>
+</button>
+</div>
+</div>
+<div class="hidden md:flex items-center relative">
+<span class="material-symbols-outlined absolute left-3 text-gray-500">search</span>
+<input class="pl-10 pr-4 h-10 rounded-full bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 text-sm focus:outline-none focus:border-primary w-64" placeholder="Search fleet..." type="text"/>
+</div>
+</div>
+<!-- Car Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="@container group cursor-pointer">
+<div class="flex flex-col h-full items-stretch justify-start rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 bg-white dark:bg-white/5 overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover group-hover:scale-105 transition-transform duration-500" data-alt="Silver 1965 Porsche 911 classic sports car parked on asphalt" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA6Fk6994qf0Ciky5H27lRPne4CRzDcrB0KGZ2q2lh-v5siOEnAbI2Av_-vrEshvgBSvCyjhZTHFCYDQ61b2PSGlmTkEL2i4_01f0WV5IsJC1e7ZrVEQLbI0bGJj4nHK9Aab-5ngNYN0pP6og6hisUucKfs5ljcXuQskWgjLbLCzdlnoXCmBxcHUSHPBgwjevLnN8Uks6hqK0lrckUg4k-ZR6Kjawr5KjMXdzZGq4Pziy2gAd_efG5__KBDvjRbnNbw38JUXGD9bhc");'>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-between gap-4 p-5 relative z-10 bg-white dark:bg-[#2a2915]">
+<div>
+<div class="flex justify-between items-start mb-2">
+<p class="text-[#1c1c0d] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">1965 Porsche 911</p>
+<div class="bg-primary/20 text-[#1c1c0d] dark:text-yellow-200 text-xs font-bold px-2 py-1 rounded-md">Luxury</div>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">Flat-6 Engine • Manual • Silver</p>
+</div>
+<div class="flex items-end gap-3 justify-between pt-2 border-t border-dashed border-gray-200 dark:border-white/10">
+<p class="text-[#9e9d47] dark:text-primary text-lg font-bold leading-normal">$450<span class="text-xs text-gray-400 font-normal">/day</span></p>
+<button class="flex items-center justify-center overflow-hidden rounded-full h-9 px-5 bg-primary hover:bg-yellow-300 text-[#1c1c0d] text-sm font-bold leading-normal transition-colors">
+                                    View Details
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="@container group cursor-pointer">
+<div class="flex flex-col h-full items-stretch justify-start rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 bg-white dark:bg-white/5 overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover group-hover:scale-105 transition-transform duration-500" data-alt="Rear view of a red 1959 Cadillac Eldorado showing large tail fins" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAFtTy18-_hHUUCzvTKy5QlbWi91hIFNiSTgBwblGdRHfFe_qEZQxM6OLpdntmUWMck0hFnZREFdnle05NccNGaXmsQMnbVk7ujcicb0o7kyNencihf5HyGD4nHSmw_Dcda_r9fX1JEUyLMJYZfEN6kWSpPMBC0RKcQwWos4PmJXhDkj3JxYN4vSBNwNlAFhgRmQ9nEc7PzeQ-fEhahsUVEqqjc6PsteRK9Kv_aveF1UDXsBhT5b-6uSq5KqrPi_OaEOuhzdRfpY98");'>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-between gap-4 p-5 relative z-10 bg-white dark:bg-[#2a2915]">
+<div>
+<div class="flex justify-between items-start mb-2">
+<p class="text-[#1c1c0d] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">1959 Cadillac Eldorado</p>
+<div class="bg-primary/20 text-[#1c1c0d] dark:text-yellow-200 text-xs font-bold px-2 py-1 rounded-md">Convertible</div>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">V8 Engine • Automatic • Red</p>
+</div>
+<div class="flex items-end gap-3 justify-between pt-2 border-t border-dashed border-gray-200 dark:border-white/10">
+<p class="text-[#9e9d47] dark:text-primary text-lg font-bold leading-normal">$600<span class="text-xs text-gray-400 font-normal">/day</span></p>
+<button class="flex items-center justify-center overflow-hidden rounded-full h-9 px-5 bg-primary hover:bg-yellow-300 text-[#1c1c0d] text-sm font-bold leading-normal transition-colors">
+                                    View Details
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="@container group cursor-pointer">
+<div class="flex flex-col h-full items-stretch justify-start rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 bg-white dark:bg-white/5 overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover group-hover:scale-105 transition-transform duration-500" data-alt="Front view of an orange 1970 Dodge Challenger muscle car" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBZDT2f11fo0xz-w4mvlB3HzB3eDGHedEh9P3m3Flkn2DfoENpHKnbYC5VkCzCOCmDlQ7ya5xvaNCRq0fLFG-k-9zg1B33k_S2LYIYtH1rYUUHd6kwTt68B-l9-8Jyq-s5N1DLuZtWT0aPzB2YkjDCGiPqBZFDJJPAgydCe-lDbWoUy6hH880Yz0zmjjp7xdWPOvMTi5yQ-jqB6c21qiXMIZBd19j_rR_5hVUczrjnk0cJMmW-ka6goKPWpAXXBrZV5rXc8z0t_JQw");'>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-between gap-4 p-5 relative z-10 bg-white dark:bg-[#2a2915]">
+<div>
+<div class="flex justify-between items-start mb-2">
+<p class="text-[#1c1c0d] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">1970 Dodge Challenger</p>
+<div class="bg-primary/20 text-[#1c1c0d] dark:text-yellow-200 text-xs font-bold px-2 py-1 rounded-md">Muscle</div>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">V8 Hemi • Manual • Orange</p>
+</div>
+<div class="flex items-end gap-3 justify-between pt-2 border-t border-dashed border-gray-200 dark:border-white/10">
+<p class="text-[#9e9d47] dark:text-primary text-lg font-bold leading-normal">$380<span class="text-xs text-gray-400 font-normal">/day</span></p>
+<button class="flex items-center justify-center overflow-hidden rounded-full h-9 px-5 bg-primary hover:bg-yellow-300 text-[#1c1c0d] text-sm font-bold leading-normal transition-colors">
+                                    View Details
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="@container group cursor-pointer">
+<div class="flex flex-col h-full items-stretch justify-start rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 bg-white dark:bg-white/5 overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover group-hover:scale-105 transition-transform duration-500" data-alt="Dark green 1967 Mustang Fastback in a studio setting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAz1tvQFs9k7JewM5LqKZ8Rpjrg1E8dmFOvdqS_xSa8_QxSZcdBl0NZxYb2OgY3IfYy3aO8HxkzPFBTV8-_4mrsaZo_J9DqM7bqDvIYkxRqwBi2A5axMPbs_sWfuHunvwAynjxPTFUXglwQwXyzNIIdMGPmKAXMxLmlw8oMfbau1mOBsiRsgQ7HQDkhVBMy5PDwSgsC-Z7z7iEJsNSN0Ub-xCMQpzji5puLysv0qzZRUj8RGAmRJCxY51Ak8nVlymPCEvXb0ZvMNh4");'>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-between gap-4 p-5 relative z-10 bg-white dark:bg-[#2a2915]">
+<div>
+<div class="flex justify-between items-start mb-2">
+<p class="text-[#1c1c0d] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">1967 Mustang Fastback</p>
+<div class="bg-primary/20 text-[#1c1c0d] dark:text-yellow-200 text-xs font-bold px-2 py-1 rounded-md">Muscle</div>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">V8 Engine • Manual • Green</p>
+</div>
+<div class="flex items-end gap-3 justify-between pt-2 border-t border-dashed border-gray-200 dark:border-white/10">
+<p class="text-[#9e9d47] dark:text-primary text-lg font-bold leading-normal">$380<span class="text-xs text-gray-400 font-normal">/day</span></p>
+<button class="flex items-center justify-center overflow-hidden rounded-full h-9 px-5 bg-primary hover:bg-yellow-300 text-[#1c1c0d] text-sm font-bold leading-normal transition-colors">
+                                    View Details
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="@container group cursor-pointer">
+<div class="flex flex-col h-full items-stretch justify-start rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 bg-white dark:bg-white/5 overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover group-hover:scale-105 transition-transform duration-500" data-alt="Red Jaguar E-Type convertible with top down" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCzX_Jsaa1VZsXbs_o2l94Xq-XbhQRujTOaqC_Bu0ud8BRrukP4vjA3KTvHsLZiVI2eTkhoUHOqv4lBgm4HKklSF_CzWmc3Ti4Nsu_aqMHMmYYFJYY-LLPaaVxAO22zO8v52MAKzkSsLiW9YeAoNl8GBHFR73foskktIyrpeEYwmVxq4qorWYZqbTQ862FDYdk9swesmyW3o9SjR0slXS9iL_FopuI9kJrNUq8qZ-YX63Ek-KEmmioEkJGOGGTv9mNSQwlXLPME298");'>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-between gap-4 p-5 relative z-10 bg-white dark:bg-[#2a2915]">
+<div>
+<div class="flex justify-between items-start mb-2">
+<p class="text-[#1c1c0d] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">1961 Jaguar E-Type</p>
+<div class="bg-primary/20 text-[#1c1c0d] dark:text-yellow-200 text-xs font-bold px-2 py-1 rounded-md">Sport</div>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">Inline-6 • Manual • Red</p>
+</div>
+<div class="flex items-end gap-3 justify-between pt-2 border-t border-dashed border-gray-200 dark:border-white/10">
+<p class="text-[#9e9d47] dark:text-primary text-lg font-bold leading-normal">$550<span class="text-xs text-gray-400 font-normal">/day</span></p>
+<button class="flex items-center justify-center overflow-hidden rounded-full h-9 px-5 bg-primary hover:bg-yellow-300 text-[#1c1c0d] text-sm font-bold leading-normal transition-colors">
+                                    View Details
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="@container group cursor-pointer">
+<div class="flex flex-col h-full items-stretch justify-start rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 bg-white dark:bg-white/5 overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover group-hover:scale-105 transition-transform duration-500" data-alt="Classic Corvette Stingray C2 in blue color" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDUzCDEhSufcRZmGPDr55aDCpSlAS3qXc8s_3Nu6MAWPQeiBZ9_zbLwoz_UzmgdL-fkCWmILqKQTBRCM5DzTrr4wbzApOoUx2ErPq0du2wAaPhftoyRMHgT6O3slIGf4ZdYrdeWxa2T1qZPoCRyq56u1deIKNlvZ1N-mWwqYEYHNOOHP6jKwOt0JpBqtjNXaTP8UXuYuhY15oMsLbgY5nH220RcaMsI25wDM32PLhukElmONkg6iZfiQByIWVcWfpOGGmnkPJA2D08");'>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-between gap-4 p-5 relative z-10 bg-white dark:bg-[#2a2915]">
+<div>
+<div class="flex justify-between items-start mb-2">
+<p class="text-[#1c1c0d] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">1963 Corvette Stingray</p>
+<div class="bg-primary/20 text-[#1c1c0d] dark:text-yellow-200 text-xs font-bold px-2 py-1 rounded-md">Classic</div>
+</div>
+<p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">V8 Engine • Manual • Blue</p>
+</div>
+<div class="flex items-end gap-3 justify-between pt-2 border-t border-dashed border-gray-200 dark:border-white/10">
+<p class="text-[#9e9d47] dark:text-primary text-lg font-bold leading-normal">$420<span class="text-xs text-gray-400 font-normal">/day</span></p>
+<button class="flex items-center justify-center overflow-hidden rounded-full h-9 px-5 bg-primary hover:bg-yellow-300 text-[#1c1c0d] text-sm font-bold leading-normal transition-colors">
+                                    View Details
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Trust Indicators -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 py-12">
+<div class="flex flex-col items-center text-center gap-3 p-6 rounded-xl bg-white dark:bg-white/5 shadow-sm">
+<span class="material-symbols-outlined text-4xl text-primary">verified_user</span>
+<h3 class="text-lg font-bold">Fully Insured Rides</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Drive with peace of mind. Comprehensive insurance is included with every rental.</p>
+</div>
+<div class="flex flex-col items-center text-center gap-3 p-6 rounded-xl bg-white dark:bg-white/5 shadow-sm">
+<span class="material-symbols-outlined text-4xl text-primary">car_repair</span>
+<h3 class="text-lg font-bold">Mechanically Pristine</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Our expert mechanics maintain every vehicle to ensure reliability and performance.</p>
+</div>
+<div class="flex flex-col items-center text-center gap-3 p-6 rounded-xl bg-white dark:bg-white/5 shadow-sm">
+<span class="material-symbols-outlined text-4xl text-primary">person</span>
+<h3 class="text-lg font-bold">Chauffeur Options</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Prefer to be driven? Professional chauffeurs are available for special occasions.</p>
+</div>
+</div>
+<!-- Newsletter -->
+<div class="rounded-2xl bg-[#1c1c0d] p-8 md:p-16 flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
+<div class="max-w-md">
+<h3 class="text-white text-3xl font-bold mb-2">Join the Drivers Club</h3>
+<p class="text-gray-400">Get exclusive access to new fleet additions, members-only events, and special offers.</p>
+</div>
+<div class="w-full max-w-md flex flex-col sm:flex-row gap-3">
+<input class="w-full rounded-full h-12 px-6 bg-white/10 border border-white/20 text-white placeholder:text-gray-500 focus:outline-none focus:border-primary focus:bg-white/20 transition-all" placeholder="Enter your email" type="email"/>
+<button class="h-12 px-8 rounded-full bg-primary hover:bg-yellow-300 text-[#1c1c0d] font-bold whitespace-nowrap transition-colors">
+                        Subscribe
+                    </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="bg-white dark:bg-[#1c1c0d] border-t border-[#f4f4e6] dark:border-white/5 py-12 px-4 sm:px-10 mt-10">
+<div class="max-w-[1280px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl text-primary">local_taxi</span>
+<span class="font-bold text-lg dark:text-white">Vintage Drives</span>
+</div>
+<div class="flex gap-8 flex-wrap justify-center">
+<a class="text-sm font-medium text-gray-600 dark:text-gray-400 hover:text-primary transition-colors" href="#">Fleet</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-400 hover:text-primary transition-colors" href="#">Experiences</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-400 hover:text-primary transition-colors" href="#">About Us</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-400 hover:text-primary transition-colors" href="#">Contact</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-400 hover:text-primary transition-colors" href="#">Terms</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-gray-100 dark:bg-white/10 flex items-center justify-center hover:bg-primary hover:text-[#1c1c0d] transition-all dark:text-white" href="#">
+<span class="material-symbols-outlined text-lg">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-gray-100 dark:bg-white/10 flex items-center justify-center hover:bg-primary hover:text-[#1c1c0d] transition-all dark:text-white" href="#">
+<span class="material-symbols-outlined text-lg">alternate_email</span>
+</a>
+</div>
+</div>
+<div class="max-w-[1280px] mx-auto text-center mt-8 text-xs text-gray-400">
+            © 2023 Vintage Drives Inc. All rights reserved.
+        </div>
+</footer>
+</body></html>

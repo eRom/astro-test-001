@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us - Vintage Drive</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f9f506",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#23220f",
+                        "text-light": "#1c1c0d",
+                        "text-dark": "#fcfcf8",
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark antialiased overflow-x-hidden">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 w-full bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-[#f4f4e6] dark:border-[#3a3928]">
+<div class="px-4 md:px-10 py-3 flex items-center justify-between max-w-[1280px] mx-auto">
+<div class="flex items-center gap-4">
+<div class="size-8 bg-primary rounded-full flex items-center justify-center text-text-light">
+<span class="material-symbols-outlined">directions_car</span>
+</div>
+<h2 class="text-text-light dark:text-white text-xl font-bold leading-tight tracking-tight">Vintage Drive</h2>
+</div>
+<nav class="hidden md:flex flex-1 justify-end gap-8 items-center">
+<div class="flex items-center gap-6">
+<a class="text-text-light dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-text-light dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors" href="#">Our Fleet</a>
+<a class="text-text-light dark:text-white text-sm font-bold border-b-2 border-primary" href="#">About Us</a>
+<a class="text-text-light dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<button class="flex cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 bg-primary hover:bg-[#e6e205] transition-colors text-text-light text-sm font-bold shadow-lg shadow-primary/20">
+<span class="truncate">Book a Car</span>
+</button>
+</nav>
+<button class="md:hidden text-text-light dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative flex flex-col items-center justify-center min-h-[600px] px-4 py-12 md:py-20">
+<div class="absolute inset-0 z-0 rounded-b-xl overflow-hidden mx-4 md:mx-10 mt-4">
+<div class="w-full h-full bg-cover bg-center" data-alt="Classic blue vintage convertible car driving on a scenic coastal highway" style="background-image: linear-gradient(rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.6) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuDR85HbEtGrHOaujAtgptMWxF_pPqEIApvu3AU3wXWa5CgVje2P8pY9OHPpWX7lckvC0AeIMkVmSs2KPtXSnL6lmMxKf_xj7zPCaOdvXx6LNuf209hwTQIPUWQHPav94b_6ny1QSGb8M59K5Trp80amkuMq1pdf_RWmw_0-wKZsJEWGbDWEjaEOYjTFTY8wUwCQ8kRvVdUgiEpcvmVFNhNd1h5N8nyfq8bfGbMEljs08xGOaTGri5SyWvA-etbK5IVev0-ZKJ7YtoU');"></div>
+</div>
+<div class="relative z-10 max-w-4xl mx-auto text-center mt-20">
+<span class="inline-block px-4 py-1.5 mb-6 rounded-full bg-primary text-text-light text-xs font-bold uppercase tracking-wider">Since 1965</span>
+<h1 class="text-white text-5xl md:text-7xl font-black leading-tight tracking-tight mb-6 drop-shadow-lg">
+                Driving Nostalgia Forward
+            </h1>
+<p class="text-gray-200 text-lg md:text-xl font-normal max-w-2xl mx-auto mb-10 leading-relaxed">
+                We bridge the gap between the golden age of motoring and modern convenience. Experience history in the driver's seat.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="flex items-center justify-center rounded-full h-12 px-8 bg-primary hover:bg-[#e6e205] text-text-light text-base font-bold transition-transform hover:scale-105">
+                    View Our Journey
+                </button>
+<button class="flex items-center justify-center rounded-full h-12 px-8 bg-white/10 backdrop-blur-sm border border-white/30 text-white hover:bg-white/20 text-base font-bold transition-transform hover:scale-105">
+                    Meet the Team
+                </button>
+</div>
+</div>
+</section>
+<!-- Our Story Section -->
+<section class="py-16 md:py-24 px-4 md:px-10 max-w-[1280px] mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">
+<div class="relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl">
+<img alt="Mechanic working on a classic vintage engine in a garage" class="w-full h-full object-cover" data-alt="Mechanic working on a vintage car engine" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvah3fQS9zmRzs-Tda8cmelESOcsTw0kkgAaDehu2wMAv89R2CiWqiFqlvXxUJFSdEr0vvj7MDqq2j5xfHutu0ImZcwVpYF9rTR9rR8UWOG65KYOLjTtlsm9RNFQUOK_oIMOxNA1YniGRzAGsfU6-JjlIj4RvN2PIfnW11QjssdByHaJsr0TtKJg36SHMJo7oMDw7RtC_WajN1QH_pwwBgZCfpqME94FuTWl97m5YUcnByndZ-2rPCUaAseoLIrBRGC2zSDuxANBg"/>
+</div>
+<div class="absolute -bottom-8 -right-8 w-48 h-48 bg-primary rounded-full hidden md:flex items-center justify-center p-4 shadow-xl z-10">
+<div class="text-center">
+<span class="block text-4xl font-black text-text-light">50+</span>
+<span class="text-sm font-bold text-text-light uppercase">Restored Classics</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<h2 class="text-text-light dark:text-white text-3xl md:text-4xl font-bold leading-tight">It started with a single Mustang and a dusty garage.</h2>
+<div class="w-20 h-1.5 bg-primary rounded-full"></div>
+<p class="text-text-light/80 dark:text-gray-300 text-lg leading-relaxed">
+                    What began as a passion project for our founder has grown into the premier collection of drivable history in the country. We don't just collect cars; we curate experiences. 
+                </p>
+<p class="text-text-light/80 dark:text-gray-300 text-lg leading-relaxed">
+                    Our mission is simple: to preserve automotive history by keeping it on the road, not just in museums. Every scratch tells a story, every engine roar sings a song of a bygone era.
+                </p>
+<div class="grid grid-cols-2 gap-6 mt-6">
+<div class="flex flex-col gap-2">
+<span class="material-symbols-outlined text-primary text-4xl">handyman</span>
+<h3 class="font-bold text-text-light dark:text-white text-lg">Expert Restoration</h3>
+<p class="text-sm text-text-light/70 dark:text-gray-400">In-house master mechanics keeping history alive.</p>
+</div>
+<div class="flex flex-col gap-2">
+<span class="material-symbols-outlined text-primary text-4xl">history_edu</span>
+<h3 class="font-bold text-text-light dark:text-white text-lg">Curated History</h3>
+<p class="text-sm text-text-light/70 dark:text-gray-400">Each vehicle comes with its original documentation.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Timeline Section -->
+<section class="bg-white dark:bg-[#2a2912] py-16 md:py-24">
+<div class="px-4 md:px-10 max-w-[960px] mx-auto">
+<div class="text-center mb-16">
+<span class="text-primary font-bold tracking-widest uppercase text-sm">Milestones</span>
+<h2 class="text-3xl md:text-4xl font-bold mt-2 text-text-light dark:text-white">Our Journey Through Time</h2>
+</div>
+<div class="relative">
+<!-- Vertical Line -->
+<div class="absolute left-[19px] md:left-1/2 top-0 bottom-0 w-0.5 bg-gray-200 dark:bg-gray-700 -translate-x-1/2"></div>
+<!-- Item 1 -->
+<div class="relative flex flex-col md:flex-row gap-8 mb-12 items-start md:items-center w-full">
+<div class="md:w-1/2 md:pr-12 md:text-right order-2 md:order-1 pl-12 md:pl-0">
+<h3 class="text-xl font-bold text-text-light dark:text-white">The First Restoration</h3>
+<p class="text-text-light/70 dark:text-gray-400 mt-2">Founder James restored a 1965 Mustang Fastback in his home garage, sparking the initial idea.</p>
+</div>
+<div class="absolute left-0 md:left-1/2 top-0 md:top-auto md:-mt-3 md:-translate-x-1/2 order-1 md:order-2 z-10">
+<div class="size-10 bg-primary rounded-full flex items-center justify-center border-4 border-white dark:border-[#2a2912]">
+<span class="material-symbols-outlined text-text-light text-sm">build</span>
+</div>
+</div>
+<div class="md:w-1/2 md:pl-12 order-3">
+<span class="text-sm font-bold text-primary bg-primary/10 px-3 py-1 rounded-full">2010</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="relative flex flex-col md:flex-row gap-8 mb-12 items-start md:items-center w-full">
+<div class="md:w-1/2 md:pr-12 md:text-right order-2 md:order-1 pl-12 md:pl-0">
+<span class="text-sm font-bold text-primary bg-primary/10 px-3 py-1 rounded-full">2014</span>
+</div>
+<div class="absolute left-0 md:left-1/2 top-0 md:top-auto md:-mt-3 md:-translate-x-1/2 order-1 md:order-2 z-10">
+<div class="size-10 bg-white dark:bg-gray-800 rounded-full flex items-center justify-center border-4 border-primary shadow-md">
+<span class="material-symbols-outlined text-primary text-sm">storefront</span>
+</div>
+</div>
+<div class="md:w-1/2 md:pl-12 order-3">
+<h3 class="text-xl font-bold text-text-light dark:text-white">Grand Opening</h3>
+<p class="text-text-light/70 dark:text-gray-400 mt-2">We opened our first showroom in downtown LA with a fleet of 5 classic American muscle cars.</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="relative flex flex-col md:flex-row gap-8 mb-12 items-start md:items-center w-full">
+<div class="md:w-1/2 md:pr-12 md:text-right order-2 md:order-1 pl-12 md:pl-0">
+<h3 class="text-xl font-bold text-text-light dark:text-white">European Expansion</h3>
+<p class="text-text-light/70 dark:text-gray-400 mt-2">Added iconic European classics like the Jaguar E-Type and Porsche 911 to our growing collection.</p>
+</div>
+<div class="absolute left-0 md:left-1/2 top-0 md:top-auto md:-mt-3 md:-translate-x-1/2 order-1 md:order-2 z-10">
+<div class="size-10 bg-primary rounded-full flex items-center justify-center border-4 border-white dark:border-[#2a2912]">
+<span class="material-symbols-outlined text-text-light text-sm">public</span>
+</div>
+</div>
+<div class="md:w-1/2 md:pl-12 order-3">
+<span class="text-sm font-bold text-primary bg-primary/10 px-3 py-1 rounded-full">2018</span>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="relative flex flex-col md:flex-row gap-8 items-start md:items-center w-full">
+<div class="md:w-1/2 md:pr-12 md:text-right order-2 md:order-1 pl-12 md:pl-0">
+<span class="text-sm font-bold text-primary bg-primary/10 px-3 py-1 rounded-full">Today</span>
+</div>
+<div class="absolute left-0 md:left-1/2 top-0 md:top-auto md:-mt-3 md:-translate-x-1/2 order-1 md:order-2 z-10">
+<div class="size-10 bg-white dark:bg-gray-800 rounded-full flex items-center justify-center border-4 border-primary shadow-md">
+<span class="material-symbols-outlined text-primary text-sm">trophy</span>
+</div>
+</div>
+<div class="md:w-1/2 md:pl-12 order-3">
+<h3 class="text-xl font-bold text-text-light dark:text-white">National Leader</h3>
+<p class="text-text-light/70 dark:text-gray-400 mt-2">Recognized as the premier vintage rental service with over 50 pristine vehicles available nationwide.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Values Grid -->
+<section class="py-16 md:py-24 px-4 md:px-10 max-w-[1280px] mx-auto">
+<h2 class="text-3xl md:text-4xl font-bold mb-12 text-center text-text-light dark:text-white">Driven By Values</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="group relative overflow-hidden rounded-xl bg-white dark:bg-[#2a2912] p-8 border border-gray-100 dark:border-gray-800 shadow-sm hover:shadow-xl hover:border-primary/50 transition-all duration-300">
+<div class="size-12 rounded-full bg-primary/20 flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-text-light transition-colors">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<h3 class="text-xl font-bold mb-3 text-text-light dark:text-white">Authenticity First</h3>
+<p class="text-text-light/70 dark:text-gray-400 leading-relaxed">
+                    We don't do replicas. Every bolt, stitch, and component is verified to be period-correct or an OEM replacement.
+                </p>
+</div>
+<!-- Card 2 -->
+<div class="group relative overflow-hidden rounded-xl bg-white dark:bg-[#2a2912] p-8 border border-gray-100 dark:border-gray-800 shadow-sm hover:shadow-xl hover:border-primary/50 transition-all duration-300">
+<div class="size-12 rounded-full bg-primary/20 flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-text-light transition-colors">
+<span class="material-symbols-outlined">sentiment_satisfied</span>
+</div>
+<h3 class="text-xl font-bold mb-3 text-text-light dark:text-white">Joy of Driving</h3>
+<p class="text-text-light/70 dark:text-gray-400 leading-relaxed">
+                    Cars are meant to be driven. We prioritize mechanical reliability so you can focus on the open road.
+                </p>
+</div>
+<!-- Card 3 -->
+<div class="group relative overflow-hidden rounded-xl bg-white dark:bg-[#2a2912] p-8 border border-gray-100 dark:border-gray-800 shadow-sm hover:shadow-xl hover:border-primary/50 transition-all duration-300">
+<div class="size-12 rounded-full bg-primary/20 flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-text-light transition-colors">
+<span class="material-symbols-outlined">handshake</span>
+</div>
+<h3 class="text-xl font-bold mb-3 text-text-light dark:text-white">Concierge Service</h3>
+<p class="text-text-light/70 dark:text-gray-400 leading-relaxed">
+                    From delivery to pick-up, our white-glove service ensures your experience is seamless and luxurious.
+                </p>
+</div>
+</div>
+</section>
+<!-- Team Section -->
+<section class="bg-white dark:bg-[#2a2912] py-16 md:py-24">
+<div class="px-4 md:px-10 max-w-[1280px] mx-auto text-center">
+<h2 class="text-3xl md:text-4xl font-bold mb-4 text-text-light dark:text-white">Meet the Pit Crew</h2>
+<p class="text-text-light/60 dark:text-gray-400 mb-16 max-w-2xl mx-auto">The passionate experts who keep our fleet purring and your experience smooth.</p>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
+<!-- Member 1 -->
+<div class="flex flex-col items-center group">
+<div class="relative size-32 md:size-40 mb-6 rounded-full overflow-hidden border-4 border-transparent group-hover:border-primary transition-all duration-300">
+<img alt="Professional man in a suit smiling" class="w-full h-full object-cover" data-alt="Portrait of James, the Founder" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTJNCcRaMyODSYh1WJ502tIHlniJpinLxyzI45x44OxXUwQZ9-P1l4tgzFsXrllpiRBgQ4n-USH3qbej5z46QQ-da0XknOzS09AQBbe3RzODeFlcuh3xc6_-nMsVGwJUf2KcILxV1S8K82IPtDtqzWI58khpU3QtEm3guoZwzzmyreLiOD1Wa913VnvGcc-ABrEfKXLb4lUlhcdpN1IAcHcOzVv0Gu6kawJ6XO5zznBbfTVhoDtLx7f2SR5VqPoCrqpQtTKtXn7-4"/>
+<div class="absolute inset-0 bg-primary/90 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+<span class="text-xs font-bold text-text-light px-2">Fave: '65 Mustang</span>
+</div>
+</div>
+<h3 class="text-lg font-bold text-text-light dark:text-white">James Sterling</h3>
+<p class="text-sm text-primary font-medium">Founder &amp; CEO</p>
+</div>
+<!-- Member 2 -->
+<div class="flex flex-col items-center group">
+<div class="relative size-32 md:size-40 mb-6 rounded-full overflow-hidden border-4 border-transparent group-hover:border-primary transition-all duration-300">
+<img alt="Professional woman smiling" class="w-full h-full object-cover" data-alt="Portrait of Sarah, Head Mechanic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpmUJ-dpOlzi3D9uZhiqaFnHkfRi1nHotH6fyVMVUmb-J_54AJlOMZrRym8J_HVu5u3ALoYPR4YnmNDpWQR-au6a0PbjJ_YKCI0iYXJFZy5DutGXktggInClbrheBCXwv0N-XqjNXH2MoY9CzStyV4PDCNQmvQQlxKjEnCyfpb5br9hq2h-jrmeHnu9T7IZaZ0znIcYOHu3g39Lf2RfMeb9QZZIi0GS1OPp2X4pmeQNQ_2WtZNF4_kXW6ncOvoOtjsR8ZSc8Avk7k"/>
+<div class="absolute inset-0 bg-primary/90 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+<span class="text-xs font-bold text-text-light px-2">Fave: Porsche 356</span>
+</div>
+</div>
+<h3 class="text-lg font-bold text-text-light dark:text-white">Sarah Jenkins</h3>
+<p class="text-sm text-primary font-medium">Head Mechanic</p>
+</div>
+<!-- Member 3 -->
+<div class="flex flex-col items-center group">
+<div class="relative size-32 md:size-40 mb-6 rounded-full overflow-hidden border-4 border-transparent group-hover:border-primary transition-all duration-300">
+<img alt="Man with glasses smiling" class="w-full h-full object-cover" data-alt="Portrait of Marcus, Fleet Manager" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1yK7TlY0cyjTnZRUmQcruSIJIFvIK9-L6OCgvP2vSwsEld8fLVABhtm1emAs6-Oglm3iLvDEUDhYwoFPIDU66IEnzmHEOoAOBYsGyMASt4lZmbjXZN9H3JwuoseRTvWAxA1H8SLwhZWj7LmiX9m4uhQ4uGvjrawt4BKmA-pfw_HLtg_QbugdE4LE6J7rXG_J3MLtPUz-U6REckykt9kZTvOFP_uTj5rTDN3ITBPncLoun5umXLh_H2LNaZoX6r91yylUGeglX1VE"/>
+<div class="absolute inset-0 bg-primary/90 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+<span class="text-xs font-bold text-text-light px-2">Fave: Aston DB5</span>
+</div>
+</div>
+<h3 class="text-lg font-bold text-text-light dark:text-white">Marcus Chen</h3>
+<p class="text-sm text-primary font-medium">Fleet Manager</p>
+</div>
+<!-- Member 4 -->
+<div class="flex flex-col items-center group">
+<div class="relative size-32 md:size-40 mb-6 rounded-full overflow-hidden border-4 border-transparent group-hover:border-primary transition-all duration-300">
+<img alt="Smiling woman looking at camera" class="w-full h-full object-cover" data-alt="Portrait of Elena, Customer Experience" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmV0Du5I7s3BfXA2BfQhgoJtTkTQqsozhqVk1grrMRCGHkC1rVLbePjHcvl8hH7j9TKhaYBnrNhlsyKpC0IvZwmzQuGdWPVjcc3rZgVEYkvFQjL50lKQdjUuaZIq0xKI3t9neP-CShUM7_FGxgtAGsRbKxQtWGHL_2CnSs6EgqMcyR8vW_KiLilSRx1zlBpgXrAQYn7UEKcODp9Lo-fa2PM7adsk5IukiBSnXrZ1W1FgeuMUyYWq4gHsWA3U_T1KrkniQ4YJSQ19w"/>
+<div class="absolute inset-0 bg-primary/90 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+<span class="text-xs font-bold text-text-light px-2">Fave: Alfa Spider</span>
+</div>
+</div>
+<h3 class="text-lg font-bold text-text-light dark:text-white">Elena Rossi</h3>
+<p class="text-sm text-primary font-medium">Concierge Lead</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-16 md:py-24 px-4 md:px-10">
+<div class="max-w-[1280px] mx-auto rounded-xl bg-background-dark dark:bg-white overflow-hidden relative">
+<div class="absolute inset-0 opacity-40 mix-blend-overlay">
+<div class="w-full h-full bg-cover bg-center" data-alt="Dark abstract view of a vintage car dashboard" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAzsX4_rFK0aHKXVjSb7xSYC6_04diu3f43WQObH66ztXeDdonqw64QL18xjeH1wUkXgf47p4oQggb3_N3rkSN7DP9rAV-qaRNG6QvOKnDRWva0GUWgLKQWH1blC8TCi3kxzAzHKoI-UKumhk5HO7HTMnIUBGkq137dDn46Gbgr-viPqy6q1eHAPIQ8mkOqCiq2Fk3x-vXIfC45V1_WNf2kvJ4gpZ927rVGE6GHx8bEEhkf5FEWCDXQn4cpK6eivTEeuJynKxnl9Gg');"></div>
+</div>
+<div class="relative z-10 p-12 md:p-24 flex flex-col items-center text-center">
+<h2 class="text-white dark:text-text-light text-4xl md:text-5xl font-black mb-6 tracking-tight">Ready to make history?</h2>
+<p class="text-gray-300 dark:text-gray-600 text-lg md:text-xl max-w-2xl mb-10">
+                    Our fleet is warmed up and waiting. Book your dream classic car today for a weekend getaway or a special event.
+                </p>
+<button class="flex items-center justify-center rounded-full h-14 px-10 bg-primary hover:bg-[#e6e205] text-text-light text-lg font-bold transition-transform hover:scale-105 shadow-xl shadow-primary/30">
+                    Explore The Fleet
+                </button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-background-light dark:bg-background-dark border-t border-[#f4f4e6] dark:border-[#3a3928] pt-16 pb-8">
+<div class="px-4 md:px-10 max-w-[1280px] mx-auto">
+<div class="flex flex-col md:flex-row justify-between gap-10 mb-16">
+<div class="flex flex-col gap-4 max-w-xs">
+<div class="flex items-center gap-3 text-text-light dark:text-white mb-2">
+<div class="size-6 bg-primary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px] text-text-light">directions_car</span>
+</div>
+<span class="text-lg font-bold">Vintage Drive</span>
+</div>
+<p class="text-sm text-text-light/60 dark:text-gray-400">
+                        Preserving the golden age of motoring for the modern driver. Located in Los Angeles, serving nationwide.
+                    </p>
+</div>
+<div class="flex flex-wrap gap-12 md:gap-24">
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-text-light dark:text-white">Explore</h4>
+<a class="text-sm text-text-light/70 dark:text-gray-400 hover:text-primary transition-colors" href="#">Our Fleet</a>
+<a class="text-sm text-text-light/70 dark:text-gray-400 hover:text-primary transition-colors" href="#">About Us</a>
+<a class="text-sm text-text-light/70 dark:text-gray-400 hover:text-primary transition-colors" href="#">Services</a>
+<a class="text-sm text-text-light/70 dark:text-gray-400 hover:text-primary transition-colors" href="#">Gift Cards</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-text-light dark:text-white">Support</h4>
+<a class="text-sm text-text-light/70 dark:text-gray-400 hover:text-primary transition-colors" href="#">FAQ</a>
+<a class="text-sm text-text-light/70 dark:text-gray-400 hover:text-primary transition-colors" href="#">Contact</a>
+<a class="text-sm text-text-light/70 dark:text-gray-400 hover:text-primary transition-colors" href="#">Insurance</a>
+<a class="text-sm text-text-light/70 dark:text-gray-400 hover:text-primary transition-colors" href="#">Terms</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-text-light dark:text-white">Connect</h4>
+<div class="flex gap-4">
+<a class="size-8 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary hover:text-text-light transition-colors text-text-light dark:text-white" href="#">
+<svg aria-hidden="true" class="size-4" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd"></path></svg>
+</a>
+<a class="size-8 rounded-full bg-gray-200 dark:bg-gray-800 flex items-center justify-center hover:bg-primary hover:text-text-light transition-colors text-text-light dark:text-white" href="#">
+<svg aria-hidden="true" class="size-4" fill="currentColor" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772 4.902 4.902 0 011.772-1.153c.636-.247 1.363-.416 2.427-.465 1.067-.047 1.407-.06 3.808-.06h.63zm2.595 3.268H12c-2.49 0-2.793.01-3.655.049-.865.04-1.332.175-1.64.295-.41.16-.704.348-.999.643-.295.295-.483.59-.643.999-.12.308-.255.775-.295 1.64-.039.862-.049 1.165-.049 3.656s.01 2.793.049 3.655c.04.865.175 1.332.295 1.64.16.41.348.704.643.999.295.295.59.483.999.643.308.12.775.255 1.64.295.862.039 1.165.049 3.656.049s2.793-.01 3.655-.049c.865-.04 1.332-.175 1.64-.295.41-.16.704-.348.999-.643.295-.295.483-.59.643-.999.12-.308.255-.775.295-1.64.039-.862.049-1.165.049-3.656s-.01-2.793-.049-3.655c-.04-.865-.175-1.332-.295-1.64-.16-.41-.348-.704-.643-.999-.295-.295-.59-.483-.999-.643-.308-.12-.775-.255-1.64-.295-.865-.039-1.167-.049-3.656-.049h-.63l-.403.003zm-2.663 3.125a4.313 4.313 0 110 8.625 4.313 4.313 0 010-8.625zm0 1.563a2.75 2.75 0 100 5.5 2.75 2.75 0 000-5.5zm5.563-3.688a1.063 1.063 0 110 2.125 1.063 1.063 0 010-2.125z" fill-rule="evenodd"></path></svg>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center border-t border-[#f4f4e6] dark:border-[#3a3928] pt-8">
+<p class="text-xs text-text-light/50 dark:text-gray-500">© 2023 Vintage Drive Inc. All rights reserved.</p>
+<div class="flex gap-4 mt-4 md:mt-0">
+<span class="text-xs text-text-light/50 dark:text-gray-500">Privacy Policy</span>
+<span class="text-xs text-text-light/50 dark:text-gray-500">Terms of Service</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

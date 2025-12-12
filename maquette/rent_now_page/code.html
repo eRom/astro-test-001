@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rent Now - Vintage Rides</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f9f506",
+              "background-light": "#f8f8f5",
+              "background-dark": "#23220f",
+              "text-main": "#1c1c0d",
+              "text-sub": "#9e9d47",
+            },
+            fontFamily: {
+              "display": ["Spline Sans", "sans-serif"],
+              "body": ["Noto Sans", "sans-serif"],
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-main antialiased selection:bg-primary selection:text-black">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-[#e5e5e0] bg-background-light/95 backdrop-blur-md px-6 py-4 md:px-10 dark:bg-background-dark/95 dark:border-stone-800">
+<div class="flex items-center gap-4 text-text-main dark:text-white">
+<div class="size-8 flex items-center justify-center bg-primary rounded-full text-black">
+<span class="material-symbols-outlined text-[20px]">directions_car</span>
+</div>
+<h2 class="text-text-main dark:text-white text-xl font-bold leading-tight tracking-tight">Vintage Rides</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8 items-center">
+<div class="flex items-center gap-9">
+<a class="text-text-main dark:text-stone-200 text-sm font-medium hover:underline decoration-primary decoration-2 underline-offset-4" href="#">Fleet</a>
+<a class="text-text-main dark:text-stone-200 text-sm font-medium hover:underline decoration-primary decoration-2 underline-offset-4" href="#">Locations</a>
+<a class="text-text-main dark:text-stone-200 text-sm font-medium hover:underline decoration-primary decoration-2 underline-offset-4" href="#">Journal</a>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 px-6 bg-black text-white hover:bg-stone-800 transition-colors text-sm font-bold leading-normal dark:bg-white dark:text-black dark:hover:bg-stone-200">
+<span class="truncate">Sign In</span>
+</button>
+</div>
+<button class="md:hidden p-2 text-text-main dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<!-- Main Content Container -->
+<div class="layout-container flex w-full justify-center py-8 px-4 md:px-8 lg:px-12">
+<div class="flex flex-col lg:flex-row gap-10 max-w-[1280px] w-full">
+<!-- Left Column: Process Flow -->
+<div class="flex-1 flex flex-col gap-10 min-w-0">
+<!-- Page Heading -->
+<div class="flex flex-col gap-3">
+<h1 class="text-text-main dark:text-white text-4xl md:text-5xl font-black leading-tight tracking-[-0.033em]">Let's get you on the road.</h1>
+<p class="text-text-sub dark:text-stone-400 text-lg font-normal">Complete your booking in 3 simple steps.</p>
+</div>
+<!-- Breadcrumbs / Stepper -->
+<div class="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-hide">
+<div class="flex items-center gap-2 px-4 py-2 bg-primary text-black rounded-full text-sm font-bold whitespace-nowrap shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] border border-black dark:shadow-[4px_4px_0px_0px_rgba(255,255,255,0.2)] dark:border-stone-700">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+                        1. Dates
+                    </div>
+<div class="h-[2px] w-8 bg-stone-300 dark:bg-stone-700 shrink-0"></div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-stone-800 text-stone-500 dark:text-stone-400 border border-stone-200 dark:border-stone-700 rounded-full text-sm font-medium whitespace-nowrap">
+<span class="material-symbols-outlined text-[18px]">directions_car</span>
+                        2. Ride
+                    </div>
+<div class="h-[2px] w-8 bg-stone-300 dark:bg-stone-700 shrink-0"></div>
+<div class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-stone-800 text-stone-500 dark:text-stone-400 border border-stone-200 dark:border-stone-700 rounded-full text-sm font-medium whitespace-nowrap">
+<span class="material-symbols-outlined text-[18px]">credit_card</span>
+                        3. Payment
+                    </div>
+</div>
+<!-- Step 1: Dates -->
+<section class="flex flex-col gap-6 p-6 md:p-8 bg-white dark:bg-[#2c2b14] rounded-lg border border-stone-200 dark:border-stone-800 shadow-sm">
+<div class="flex items-center justify-between">
+<h2 class="text-text-main dark:text-white text-2xl font-bold tracking-tight">When do you need the ride?</h2>
+<span class="hidden md:inline-flex items-center justify-center size-8 rounded-full bg-background-light dark:bg-background-dark text-text-sub">
+<span class="material-symbols-outlined">edit_calendar</span>
+</span>
+</div>
+<div class="flex flex-col lg:flex-row gap-8 items-start">
+<!-- Calendar Inputs Wrapper -->
+<div class="w-full flex flex-col gap-4">
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-2">
+<label class="text-xs font-bold uppercase tracking-wider text-text-sub pl-2">Pick-up</label>
+<button class="flex items-center justify-between w-full h-14 px-4 bg-background-light dark:bg-background-dark rounded-full border border-stone-200 dark:border-stone-700 text-left hover:border-primary transition-colors group">
+<span class="text-text-main dark:text-white font-medium">Oct 05, 2023</span>
+<span class="material-symbols-outlined text-stone-400 group-hover:text-primary">arrow_drop_down</span>
+</button>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-xs font-bold uppercase tracking-wider text-text-sub pl-2">Drop-off</label>
+<button class="flex items-center justify-between w-full h-14 px-4 bg-background-light dark:bg-background-dark rounded-full border border-stone-200 dark:border-stone-700 text-left hover:border-primary transition-colors group">
+<span class="text-text-main dark:text-white font-medium">Oct 07, 2023</span>
+<span class="material-symbols-outlined text-stone-400 group-hover:text-primary">arrow_drop_down</span>
+</button>
+</div>
+</div>
+<!-- Simplified Calendar View -->
+<div class="mt-4 w-full overflow-hidden rounded-xl border border-stone-100 dark:border-stone-800">
+<div class="flex items-center justify-between p-4 bg-background-light dark:bg-background-dark">
+<button class="p-2 hover:bg-white dark:hover:bg-stone-800 rounded-full transition-colors"><span class="material-symbols-outlined">chevron_left</span></button>
+<p class="font-bold text-text-main dark:text-white">October 2023</p>
+<button class="p-2 hover:bg-white dark:hover:bg-stone-800 rounded-full transition-colors"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+<div class="p-4 bg-white dark:bg-[#2c2b14]">
+<div class="grid grid-cols-7 text-center mb-2">
+<div class="text-xs font-bold text-stone-400 py-2">S</div>
+<div class="text-xs font-bold text-stone-400 py-2">M</div>
+<div class="text-xs font-bold text-stone-400 py-2">T</div>
+<div class="text-xs font-bold text-stone-400 py-2">W</div>
+<div class="text-xs font-bold text-stone-400 py-2">T</div>
+<div class="text-xs font-bold text-stone-400 py-2">F</div>
+<div class="text-xs font-bold text-stone-400 py-2">S</div>
+</div>
+<div class="grid grid-cols-7 gap-y-2">
+<button class="h-10 w-full flex items-center justify-center text-sm rounded-full text-stone-300">1</button>
+<button class="h-10 w-full flex items-center justify-center text-sm rounded-full text-stone-300">2</button>
+<button class="h-10 w-full flex items-center justify-center text-sm rounded-full text-stone-300">3</button>
+<button class="h-10 w-full flex items-center justify-center text-sm rounded-full text-stone-300">4</button>
+<!-- Selected Range Start -->
+<button class="relative h-10 w-full flex items-center justify-center text-sm font-bold text-black z-10">
+<div class="absolute inset-y-0 left-0 w-full bg-primary/20 rounded-l-full"></div>
+<div class="absolute size-10 bg-primary rounded-full shadow-sm z-0"></div>
+<span class="relative z-10">5</span>
+</button>
+<!-- Range Middle -->
+<button class="relative h-10 w-full flex items-center justify-center text-sm font-medium text-black">
+<div class="absolute inset-y-0 w-full bg-primary/20"></div>
+                                            6
+                                        </button>
+<!-- Selected Range End -->
+<button class="relative h-10 w-full flex items-center justify-center text-sm font-bold text-black z-10">
+<div class="absolute inset-y-0 right-0 w-full bg-primary/20 rounded-r-full"></div>
+<div class="absolute size-10 bg-primary rounded-full shadow-sm z-0"></div>
+<span class="relative z-10">7</span>
+</button>
+<button class="h-10 w-full flex items-center justify-center text-sm rounded-full text-text-main dark:text-white hover:bg-stone-100 dark:hover:bg-stone-700">8</button>
+<button class="h-10 w-full flex items-center justify-center text-sm rounded-full text-text-main dark:text-white hover:bg-stone-100 dark:hover:bg-stone-700">9</button>
+<button class="h-10 w-full flex items-center justify-center text-sm rounded-full text-text-main dark:text-white hover:bg-stone-100 dark:hover:bg-stone-700">10</button>
+<button class="h-10 w-full flex items-center justify-center text-sm rounded-full text-text-main dark:text-white hover:bg-stone-100 dark:hover:bg-stone-700">11</button>
+<button class="h-10 w-full flex items-center justify-center text-sm rounded-full text-text-main dark:text-white hover:bg-stone-100 dark:hover:bg-stone-700">12</button>
+<button class="h-10 w-full flex items-center justify-center text-sm rounded-full text-text-main dark:text-white hover:bg-stone-100 dark:hover:bg-stone-700">13</button>
+<button class="h-10 w-full flex items-center justify-center text-sm rounded-full text-text-main dark:text-white hover:bg-stone-100 dark:hover:bg-stone-700">14</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Step 2: Choose Car -->
+<section class="flex flex-col gap-6">
+<h2 class="text-text-main dark:text-white text-2xl font-bold tracking-tight px-2">Choose your classic</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Car Card 1 (Selected) -->
+<div class="group relative flex flex-col rounded-lg bg-white dark:bg-[#2c2b14] border-2 border-primary overflow-hidden shadow-[4px_4px_0px_0px_rgba(249,245,6,0.3)] transition-transform hover:-translate-y-1">
+<div class="absolute top-4 right-4 z-10">
+<span class="flex items-center justify-center size-8 bg-primary rounded-full text-black shadow-sm">
+<span class="material-symbols-outlined text-lg font-bold">check</span>
+</span>
+</div>
+<div class="h-48 w-full bg-stone-100 dark:bg-stone-800 flex items-center justify-center overflow-hidden">
+<img alt="Blue classic vintage sports car side profile on a clean background" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="Vintage blue sports car side view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPUckDuOx8Fa7YqpmE1BDymimSKoOg3sp5i9W-HAGUZTZs6yrecPXa6xQVra_wfDEbh4PNY4zmYPV_9YjbAbmxgEZMnTdUFUINskfusEcYHIE5jWU8WPtYVdzPDLkqubYMCwk8N0-gcebWsW9JWZ2Psfvm03SxR08SwYcRDCXhQ2oYV5J36RKnwRtBK0soJK_TTmdoilX1oOVGMIvhc2YCNP4D2oPXOktywUPnFxjiJGSOeKBNwhPBDCjsJQfpeJIfdGYECNnlYBM"/>
+</div>
+<div class="p-5 flex flex-col gap-3">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-bold text-lg text-text-main dark:text-white">1969 Chevrolet Camaro</h3>
+<p class="text-sm text-text-sub">Manual • 2 Seats • Petrol</p>
+</div>
+<p class="font-bold text-lg text-text-main dark:text-white">$150<span class="text-xs font-normal text-text-sub">/day</span></p>
+</div>
+</div>
+</div>
+<!-- Car Card 2 -->
+<div class="group relative flex flex-col rounded-lg bg-white dark:bg-[#2c2b14] border border-stone-200 dark:border-stone-800 overflow-hidden hover:shadow-lg transition-transform hover:-translate-y-1">
+<div class="h-48 w-full bg-stone-100 dark:bg-stone-800 flex items-center justify-center overflow-hidden">
+<img alt="Red Ferrari classic car parked on a road" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="Red classic Ferrari car" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGa5vrojwfLFgapuV0p_V9NBlstZaCJMsr3OnDdisYvTh3rzQMn0Ue39Z0Uyme5Sur42mFaFff6Y-9g8kVkaWN7OyGk8SqVlxuJYqjTxLTfRqv1DMnbQqtIBrjkU08XVUelXOJFBHWQ5ulhn_lXFpJO-1m_PKLww1gbc-bnlTXtbCqJ1Kf20bknmw2HclNcy1KX_HVK3je9vreNhyo1dO_JUdAgsUr1BExK4_Vpiah0ucQLer8Au8gVV5TRJzlWTx8molYIx3S7vE"/>
+</div>
+<div class="p-5 flex flex-col gap-3">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-bold text-lg text-text-main dark:text-white">1987 Ferrari Testarossa</h3>
+<p class="text-sm text-text-sub">Manual • 2 Seats • Petrol</p>
+</div>
+<p class="font-bold text-lg text-text-main dark:text-white">$450<span class="text-xs font-normal text-text-sub">/day</span></p>
+</div>
+<button class="mt-2 w-full h-10 rounded-full border border-stone-300 dark:border-stone-700 text-sm font-bold text-text-main dark:text-white hover:bg-black hover:text-primary hover:border-black transition-colors">
+                                    Select
+                                </button>
+</div>
+</div>
+<!-- Car Card 3 -->
+<div class="group relative flex flex-col rounded-lg bg-white dark:bg-[#2c2b14] border border-stone-200 dark:border-stone-800 overflow-hidden hover:shadow-lg transition-transform hover:-translate-y-1">
+<div class="h-48 w-full bg-stone-100 dark:bg-stone-800 flex items-center justify-center overflow-hidden">
+<img alt="Beige classic Porsche 911 vintage car" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="Beige vintage Porsche 911" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCR62Dxa8pP2lsO7dLEOBI_jJCUaJUNPo3tjH7T23LtCNKPwJNRcWJ_300aKxB7b88NBPBToPkt2nCOI8rRfkT9_5Pc5BXM4ggTxzsdhzs7ZMUkc3OezBOodNgLAi5QZHmRm91QOFr1S1vadf9iorkcH1dCut8L0xZWwMjmz7-PPEzLxcqSA16DV7Nw6C-RcbR5mLh5YbD1GpJfpPL5Mkne4PbqMMJNnqgCk9hN2amu1BrrlKzWahUYKVZHDA4ME0UqX3ocEFL01SM"/>
+</div>
+<div class="p-5 flex flex-col gap-3">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-bold text-lg text-text-main dark:text-white">1973 Porsche 911 Carrera</h3>
+<p class="text-sm text-text-sub">Manual • 4 Seats • Petrol</p>
+</div>
+<p class="font-bold text-lg text-text-main dark:text-white">$280<span class="text-xs font-normal text-text-sub">/day</span></p>
+</div>
+<button class="mt-2 w-full h-10 rounded-full border border-stone-300 dark:border-stone-700 text-sm font-bold text-text-main dark:text-white hover:bg-black hover:text-primary hover:border-black transition-colors">
+                                    Select
+                                </button>
+</div>
+</div>
+<!-- Car Card 4 -->
+<div class="group relative flex flex-col rounded-lg bg-white dark:bg-[#2c2b14] border border-stone-200 dark:border-stone-800 overflow-hidden hover:shadow-lg transition-transform hover:-translate-y-1">
+<div class="h-48 w-full bg-stone-100 dark:bg-stone-800 flex items-center justify-center overflow-hidden">
+<img alt="Classic red sports car front view" class="w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500" data-alt="Red classic sports car front" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgmQeY-gttTKJtR49-EBhya1jxcmV9bvoNRZhbsKVIGhQI26g1w9ICpyvW69ePJmPtVq8NiXTXKopdmznuSNJIXDlv-O18Qk-Y9c-7rD6rJ57ADhcD-HPv1Q_nGSrRZUc_tA0uZl2vMJt7rrZFbnG0nv2L6zaM0YQw2Ig0Z3uvSfXuJrdaQjmssJAczUTKxAc_fI0VzEY12U4NkkqNTysKRcrqs29HNB4MYQNxNjRuXuvU98HUhl6wtMh_ogCEHi1-HtMBl5khu1U"/>
+</div>
+<div class="p-5 flex flex-col gap-3">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-bold text-lg text-text-main dark:text-white">1966 Ford Mustang</h3>
+<p class="text-sm text-text-sub">Auto • 4 Seats • Petrol</p>
+</div>
+<p class="font-bold text-lg text-text-main dark:text-white">$195<span class="text-xs font-normal text-text-sub">/day</span></p>
+</div>
+<button class="mt-2 w-full h-10 rounded-full border border-stone-300 dark:border-stone-700 text-sm font-bold text-text-main dark:text-white hover:bg-black hover:text-primary hover:border-black transition-colors">
+                                    Select
+                                </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Step 3: Payment Form -->
+<section class="flex flex-col gap-6 p-6 md:p-8 bg-white dark:bg-[#2c2b14] rounded-lg border border-stone-200 dark:border-stone-800 shadow-sm mb-12">
+<h2 class="text-text-main dark:text-white text-2xl font-bold tracking-tight">Secure your booking</h2>
+<form class="flex flex-col gap-5">
+<div class="flex flex-col gap-2">
+<label class="text-xs font-bold uppercase tracking-wider text-text-sub pl-2">Cardholder Name</label>
+<input class="w-full h-14 px-6 rounded-full border border-stone-200 dark:border-stone-700 bg-background-light dark:bg-background-dark text-text-main dark:text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="e.g. John Doe" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-xs font-bold uppercase tracking-wider text-text-sub pl-2">Card Number</label>
+<div class="relative">
+<input class="w-full h-14 px-6 rounded-full border border-stone-200 dark:border-stone-700 bg-background-light dark:bg-background-dark text-text-main dark:text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all font-mono" placeholder="0000 0000 0000 0000" type="text"/>
+<div class="absolute right-4 top-1/2 -translate-y-1/2 flex gap-2">
+<span class="material-symbols-outlined text-stone-400">credit_card</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-2">
+<label class="text-xs font-bold uppercase tracking-wider text-text-sub pl-2">Expiry Date</label>
+<input class="w-full h-14 px-6 rounded-full border border-stone-200 dark:border-stone-700 bg-background-light dark:bg-background-dark text-text-main dark:text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all font-mono" placeholder="MM/YY" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-xs font-bold uppercase tracking-wider text-text-sub pl-2">CVC</label>
+<input class="w-full h-14 px-6 rounded-full border border-stone-200 dark:border-stone-700 bg-background-light dark:bg-background-dark text-text-main dark:text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all font-mono" placeholder="123" type="text"/>
+</div>
+</div>
+</form>
+</section>
+</div>
+<!-- Right Column: Sticky Summary Sidebar -->
+<div class="w-full lg:w-[380px] shrink-0">
+<div class="sticky top-28 flex flex-col gap-4">
+<!-- Summary Card -->
+<div class="bg-white dark:bg-[#2c2b14] rounded-lg p-6 border border-stone-200 dark:border-stone-800 shadow-xl shadow-stone-200/50 dark:shadow-none flex flex-col gap-6">
+<div class="flex items-center justify-between border-b border-stone-100 dark:border-stone-800 pb-4">
+<h3 class="text-lg font-bold text-text-main dark:text-white">Rental Summary</h3>
+<span class="text-xs font-bold bg-primary text-black px-2 py-1 rounded">3 DAYS</span>
+</div>
+<!-- Selected Car Mini View -->
+<div class="flex gap-4 items-center">
+<div class="w-20 h-20 bg-stone-100 dark:bg-stone-800 rounded-2xl overflow-hidden shrink-0">
+<img alt="Thumbnail of blue vintage camaro" class="w-full h-full object-cover" data-alt="Blue vintage car thumbnail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhZnzpCd5-W7nZvmUwWitN9HgtOX93-nNaRn8ICK4auPXTBPm2PRnm2d-1sgaIi2CYb-pXtDhQ56G1iPfQ6klQGfw8QY-O5vvhN_0ta1TLx7rwyLwCS6nQAs_EX6PGr6WP7dc6qoSiOCfmrJu6in11oudH2rmxjQlJMXumBLNVhRIjyX0oj7cJwuZl3358tjhBVLgnl5R1cjamFCwp4sixTN2TWpO2UeRb0U9t-TxuIL2pSi5SGSbxB2s6GdAquA6SDcYd3dcKChk"/>
+</div>
+<div class="flex flex-col">
+<span class="text-xs font-bold text-text-sub uppercase tracking-wide">Selected Ride</span>
+<h4 class="font-bold text-text-main dark:text-white leading-tight">1969 Chevrolet Camaro</h4>
+</div>
+</div>
+<!-- Date Summary -->
+<div class="flex flex-col gap-3 bg-background-light dark:bg-background-dark p-4 rounded-xl">
+<div class="flex justify-between items-center text-sm">
+<span class="text-text-sub">Pick-up</span>
+<span class="font-bold text-text-main dark:text-white">Oct 05, 10:00 AM</span>
+</div>
+<div class="w-full h-[1px] bg-stone-200 dark:bg-stone-700"></div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-text-sub">Drop-off</span>
+<span class="font-bold text-text-main dark:text-white">Oct 07, 10:00 AM</span>
+</div>
+</div>
+<!-- Price Breakdown -->
+<div class="flex flex-col gap-2 pt-2">
+<div class="flex justify-between text-sm text-text-sub">
+<span>Daily Rate</span>
+<span>$150.00 x 3</span>
+</div>
+<div class="flex justify-between text-sm text-text-sub">
+<span>Service Fee</span>
+<span>$25.00</span>
+</div>
+<div class="flex justify-between text-sm text-text-sub">
+<span>Insurance</span>
+<span>$45.00</span>
+</div>
+<div class="flex justify-between items-end mt-4 pt-4 border-t border-stone-100 dark:border-stone-800">
+<span class="font-bold text-lg text-text-main dark:text-white">Total</span>
+<span class="font-black text-3xl text-text-main dark:text-white tracking-tighter">$520.00</span>
+</div>
+</div>
+<!-- CTA Button -->
+<button class="group w-full h-14 bg-primary rounded-full flex items-center justify-center gap-2 text-black font-bold text-lg hover:shadow-[0px_4px_20px_rgba(249,245,6,0.4)] transition-all transform active:scale-95">
+<span>Book Ride</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<p class="text-center text-xs text-text-sub px-4 leading-relaxed">
+                            By clicking "Book Ride", you agree to our Terms of Service and Cancellation Policy.
+                        </p>
+</div>
+<!-- Trust Badges -->
+<div class="flex justify-center gap-4 py-2 opacity-60 grayscale">
+<span class="material-symbols-outlined text-3xl" title="Secure Payment">lock</span>
+<span class="material-symbols-outlined text-3xl" title="Verified Cars">verified</span>
+<span class="material-symbols-outlined text-3xl" title="24/7 Support">support_agent</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>

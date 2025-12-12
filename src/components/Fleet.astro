@@ -1,0 +1,83 @@
+---
+const cars = [
+  {
+    name: "1967 Ford Mustang",
+    rating: "4.9",
+    price: 250,
+    unit: "/ day",
+    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDHBbdDZnbPUxoZ6brlcxycpW41gBFwNz0v3dRC2aYV17NKa4aEoJOng7N3GOV2YOKOM6ysUiGveFlSZl9_jDHb_2KmAlLSqgKKNqzd_m3js_phxOXttOqLMD8CxKIT-Ai1NyRkCLTcPD4M4_dEsBc1kcwLZSX7FgvSkG6yayLwiJfLCo9dKY3vfo-31muwn5aviyUBMmXGpRyGMA-AEwIWP20-7h1yld793T0aI9LwaoL9brZnER6HzeQT-W8QNjQrCM0NsUBfRmk",
+    transmission: "Automatic",
+    description: "The quintessential American muscle car. Features a V8 engine and convertible top for the ultimate summer drive."
+  },
+  {
+    name: "1955 Porsche 356",
+    rating: "5.0",
+    price: 400,
+    unit: "/ day",
+    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAybK3-a1b7bGt872MhZMNeMAsYPToJZm87o1buUrwR737AS4xWGhSiTJRA8VTlkJzBO5zVjhLIYdf_KK799d5HSnKG2a1D6ZWn0wOoblUL-IdW9meyRFDQ84ZtLavMwuhlkhezpDuiAkVlVemaG6zlkAexlpJC6I8alsOO3AEJU6lIKXEIlpazfawHYN4Q1msnNOVvjM-udasaYi0fL5SpfQU5EiNKviiSt-pXp02HNaC6GUdtxwQQQeIQef-bBL63dsAVBzevPts",
+    transmission: "Manual",
+    description: "A masterpiece of engineering and style. The Speedster offers an unfiltered driving experience."
+  },
+  {
+    name: "1963 Corvette Sting Ray",
+    rating: "4.8",
+    price: 300,
+    unit: "/ day",
+    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBReyMaQPU6lL_fn9nmTsqympwdAjDFHbPNtkyeuVwTL9a_vcA3DUp-GB953X3iPbrbfx2Dml08NISKzIRMrbZWktoxdI6lp7lgUXT5cWLbGyZGxxPqAAnQcwUPAxz5gTQQ6oGARwESWZWJw3j0OskrRL19k7ZMv0NaiIpUYb_FJZ8fLmTD9x8ItEHovrUc8dJEvq-1aeOQaJPdS5lquHYbxAx9cX5dY5J48y-m6xWXuYcTXUkcP1vtQ1N4AvtPxwBEI0kLDDduCAI",
+    transmission: "Manual",
+    description: "The iconic split-window coupe. Powerful performance combined with futuristic 60s design."
+  }
+];
+---
+
+<section class="bg-white py-20 dark:bg-[#2a291c]" id="fleet">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="flex items-end justify-between mb-10">
+      <div>
+        <h2 class="text-3xl font-bold tracking-tight text-text-main dark:text-white sm:text-4xl">Featured Fleet</h2>
+        <p class="mt-4 text-lg text-text-muted">Hand-picked classics ready for your next adventure.</p>
+      </div>
+      <a class="hidden items-center gap-1 text-sm font-bold text-text-main hover:underline dark:text-primary sm:flex" href="#">
+        View all cars <span class="material-symbols-outlined text-sm">arrow_forward</span>
+      </a>
+    </div>
+    <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+      {cars.map((car) => (
+        <div class="group flex flex-col overflow-hidden rounded-xl bg-background-light transition-all hover:-translate-y-1 hover:shadow-lg dark:bg-[#3a392a]">
+          <div class="relative aspect-[4/3] w-full overflow-hidden">
+            <img alt={`${car.name}`} class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" src={car.image}/>
+            <div class="absolute right-4 top-4 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-text-main backdrop-blur-sm">
+              {car.transmission}
+            </div>
+          </div>
+          <div class="flex flex-1 flex-col p-6">
+            <div class="mb-2 flex items-center justify-between">
+              <h3 class="text-xl font-bold text-text-main dark:text-white">{car.name}</h3>
+              <div class="flex items-center gap-1 text-yellow-500">
+                <span class="material-symbols-outlined text-[18px] fill-current">star</span>
+                <span class="text-sm font-bold text-text-main dark:text-white">{car.rating}</span>
+              </div>
+            </div>
+            <p class="mb-6 line-clamp-2 text-sm text-text-muted dark:text-gray-400">
+              {car.description}
+            </p>
+            <div class="mt-auto flex items-center justify-between border-t border-gray-200 pt-4 dark:border-gray-700">
+              <div>
+                <span class="text-lg font-bold text-text-main dark:text-primary">${car.price}</span>
+                <span class="text-sm text-text-muted">{car.unit}</span>
+              </div>
+              <button class="rounded-full bg-text-main px-5 py-2 text-sm font-bold text-white transition-colors hover:bg-primary hover:text-text-main cursor-pointer dark:bg-white dark:text-text-main dark:hover:bg-primary">
+                Rent Now
+              </button>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+    <div class="mt-12 flex justify-center sm:hidden">
+      <a class="flex h-12 w-full items-center justify-center rounded-full border border-gray-300 bg-transparent text-sm font-bold text-text-main hover:bg-gray-50 dark:border-gray-600 dark:text-white dark:hover:bg-white/5" href="#">
+        View full collection
+      </a>
+    </div>
+  </div>
+</section>
