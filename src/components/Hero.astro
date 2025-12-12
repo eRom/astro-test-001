@@ -1,0 +1,113 @@
+---
+import { Icon } from 'astro-icon/components';
+---
+
+<section class="relative w-full overflow-hidden">
+  <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+    <div class="relative overflow-hidden rounded-xl bg-gray-900 shadow-2xl">
+      <!-- Background Image -->
+      <div class="absolute inset-0 z-0">
+        <img
+          alt="Sleek black vintage convertible driving on a coastal highway at sunset"
+          class="h-full w-full object-cover opacity-60"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuD36p3jUcQJkpQpQyHUeCRDilG2pvzwKgCiQH4qv96h7EJpYKvSV7nXy5AXPOYkQFnwRuH0E8KnEe5tjMOM1K2iKwuzzMYWpfN26AEvcAnxikhQ1OlswD5FbRZ-ZLDaOyS5zPILh0RZmJ-oFR4qjJ4_afeITsNqnmMdcrIdGCcu-b2S86H-626rPx_8T8l9y1pPsc_IPrtKABypiCyN26mn2b8XQe6FQVHMAD53uAwZkRvXPhuzeI7AbzLiGqP-6MRMLCtBeeuWno8"
+        />
+      </div>
+      <div
+        class="relative z-10 flex min-h-[500px] flex-col justify-center px-6 py-16 sm:px-12 lg:min-h-[600px] lg:px-20"
+      >
+        <h1
+          class="max-w-2xl text-4xl font-black leading-tight tracking-tight text-white sm:text-5xl md:text-6xl lg:leading-none"
+        >
+          Drive the Dream.<br />Rent a Classic Today.
+        </h1>
+        <p class="mt-6 max-w-lg text-lg text-gray-200 sm:text-xl">
+          Experience the thrill of the past with our curated collection of vintage automobiles.
+          Perfect for weddings, events, or a weekend escape.
+        </p>
+        <div class="mt-10 flex flex-wrap gap-4">
+          <a
+            class="flex h-12 items-center justify-center rounded-full bg-primary px-8 text-base font-bold text-text-main transition-transform hover:scale-105 active:scale-95"
+            href="#fleet"
+          >
+            Browse Collection
+          </a>
+          <button
+            class="flex h-12 items-center justify-center rounded-full border-2 border-white bg-transparent px-8 text-base font-bold text-white transition-colors hover:bg-white hover:text-text-main"
+          >
+            View Services
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Overlapping Search Bar -->
+  <div class="relative z-20 mx-auto -mt-10 max-w-5xl px-4 sm:px-6 lg:px-8">
+    <div class="rounded-xl bg-white p-4 shadow-xl dark:bg-[#2a291c] sm:rounded-full sm:p-2">
+      <form class="flex flex-col gap-2 sm:flex-row sm:items-center">
+        <div class="relative flex-1 rounded-full bg-background-light px-4 py-3 dark:bg-[#3a392a]">
+          <div class="flex items-center gap-3">
+            <Icon name="mdi:calendar-month" class="text-text-muted" />
+            <div class="flex w-full flex-col">
+              <label
+                class="text-xs font-semibold uppercase tracking-wider text-text-muted"
+                for="pickup">Pick-up Date</label
+              >
+              <input
+                class="w-full border-none bg-transparent p-0 text-sm font-medium text-text-main focus:ring-0 dark:text-white"
+                id="pickup"
+                placeholder="Select date"
+                type="date"
+              />
+            </div>
+          </div>
+        </div>
+        <div class="relative flex-1 rounded-full bg-background-light px-4 py-3 dark:bg-[#3a392a]">
+          <div class="flex items-center gap-3">
+            <Icon name="mdi:calendar-month" class="text-text-muted" />
+            <div class="flex w-full flex-col">
+              <label
+                class="text-xs font-semibold uppercase tracking-wider text-text-muted"
+                for="return">Return Date</label
+              >
+              <input
+                class="w-full border-none bg-transparent p-0 text-sm font-medium text-text-main focus:ring-0 dark:text-white"
+                id="return"
+                placeholder="Select date"
+                type="date"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="relative flex-[1.5] rounded-full bg-background-light px-4 py-3 dark:bg-[#3a392a]"
+        >
+          <div class="flex items-center gap-3">
+            <Icon name="mdi:directions-car" class="text-text-muted" />
+            <div class="flex w-full flex-col">
+              <label
+                class="text-xs font-semibold uppercase tracking-wider text-text-muted"
+                for="model">Car Model</label
+              >
+              <select
+                class="w-full border-none bg-transparent p-0 text-sm font-medium text-text-main focus:ring-0 dark:text-white"
+                id="model"
+              >
+                <option>Any Model</option>
+                <option>Mustang '67</option>
+                <option>Porsche 356</option>
+                <option>Corvette '63</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <button
+          class="mt-2 flex h-14 w-full items-center justify-center rounded-full bg-primary text-base font-bold text-text-main shadow-md transition-transform hover:scale-105 active:scale-95 sm:mt-0 sm:h-14 sm:w-16 sm:shrink-0"
+          type="button"
+        >
+          <Icon name="mdi:search" class="text-[28px]" />
+        </button>
+      </form>
+    </div>
+  </div>
+</section>

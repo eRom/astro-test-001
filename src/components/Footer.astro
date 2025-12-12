@@ -1,0 +1,120 @@
+---
+import { Icon } from 'astro-icon/components';
+---
+
+<footer
+  class="border-t border-gray-200 bg-background-light pb-8 pt-16 dark:border-gray-800 dark:bg-[#1a190b]"
+>
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="flex flex-col gap-4">
+        <div class="flex items-center gap-2">
+          <div
+            class="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-text-main"
+          >
+            <Icon name="mdi:directions-car" class="text-[20px]" />
+          </div>
+          <span class="text-lg font-bold tracking-tight text-text-main dark:text-white"
+            >Vintage Rides</span
+          >
+        </div>
+        <p class="text-sm leading-relaxed text-text-muted">
+          Bringing the golden age of motoring to the modern driver. Premium vintage car rentals for
+          every occasion.
+        </p>
+        <div class="mt-2 flex gap-4">
+          <a class="text-text-muted transition-colors hover:text-primary" href="#"
+            ><Icon name="mdi:web" /></a
+          >
+          <a class="text-text-muted transition-colors hover:text-primary" href="#"
+            ><Icon name="mdi:camera" /></a
+          >
+          <a class="text-text-muted transition-colors hover:text-primary" href="#"
+            ><Icon name="mdi:email-outline" /></a
+          >
+        </div>
+      </div>
+      <div>
+        <h4 class="mb-4 text-sm font-bold uppercase tracking-wider text-text-main dark:text-white">
+          Explore
+        </h4>
+        <ul class="flex flex-col gap-3">
+          <li>
+            <a class="text-sm text-text-muted transition-colors hover:text-primary" href="#"
+              >Fleet Collection</a>
+          </li>
+          <li>
+            <a class="text-sm text-text-muted transition-colors hover:text-primary" href="#"
+              >How It Works</a>
+          </li>
+          <li>
+            <a class="text-sm text-text-muted transition-colors hover:text-primary" href="#"
+              >Pricing</a>
+          </li>
+          <li>
+            <a class="text-sm text-text-muted transition-colors hover:text-primary" href="#"
+              >Gift Cards</a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="mb-4 text-sm font-bold uppercase tracking-wider text-text-main dark:text-white">
+          Company
+        </h4>
+        <ul class="flex flex-col gap-3">
+          <li>
+            <a class="text-sm text-text-muted transition-colors hover:text-primary" href="#"
+              >About Us</a>
+          </li>
+          <li>
+            <a class="text-sm text-text-muted transition-colors hover:text-primary" href="#"
+              >Testimonials</a>
+          </li>
+          <li>
+            <a class="text-sm text-text-muted transition-colors hover:text-primary" href="#"
+              >Terms of Service</a>
+          </li>
+          <li>
+            <a class="text-sm text-text-muted transition-colors hover:text-primary" href="#"
+              >Privacy Policy</a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="mb-4 text-sm font-bold uppercase tracking-wider text-text-main dark:text-white">
+          Stay Updated
+        </h4>
+        <p class="mb-4 text-sm text-text-muted">
+          Subscribe to our newsletter for new arrivals and exclusive offers.
+        </p>
+        <form class="flex flex-col gap-2">
+          <input
+            class="h-10 w-full rounded-full border-none bg-white px-4 text-sm text-text-main placeholder:text-gray-400 focus:ring-2 focus:ring-primary dark:bg-white/10 dark:text-white"
+            placeholder="Enter your email"
+            type="email"
+          />
+          <button
+            class="h-10 w-full rounded-full bg-primary text-sm font-bold text-text-main transition-colors hover:bg-primary/90"
+            type="submit">Subscribe</button
+          >
+        </form>
+      </div>
+    </div>
+    <div
+      class="mt-16 flex flex-col items-center justify-between gap-4 border-t border-gray-200 pt-8 dark:border-gray-800 sm:flex-row"
+    >
+      <p class="text-sm text-text-muted">© 2024 Vintage Rides. All rights reserved.</p>
+      <div class="flex gap-6">
+        <a class="text-sm text-text-muted hover:text-text-main dark:hover:text-white" href="#"
+          >Privacy</a
+        >
+        <a class="text-sm text-text-muted hover:text-text-main dark:hover:text-white" href="#"
+          >Terms</a
+        >
+        <a class="text-sm text-text-muted hover:text-text-main dark:hover:text-white" href="#"
+          >Sitemap</a
+        >
+      </div>
+    </div>
+  </div>
+</footer>

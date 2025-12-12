@@ -1,0 +1,59 @@
+---
+import { Icon } from 'astro-icon/components';
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+
+export interface Props {
+  image: ImageMetadata;
+  alt: string;
+  transmission: 'Automatic' | 'Manual';
+  name: string;
+  rating: number;
+  description: string;
+  price: number;
+}
+
+const { image, alt, transmission, name, rating, description, price } = Astro.props;
+---
+
+<div
+  class="group flex flex-col overflow-hidden rounded-xl bg-background-light transition-all hover:-translate-y-1 hover:shadow-lg dark:bg-[#3a392a]"
+>
+  <div class="relative aspect-[4/3] w-full overflow-hidden">
+    <Image
+      src={image}
+      alt={alt}
+      class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+    />
+    <div
+      class="absolute right-4 top-4 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-text-main backdrop-blur-sm"
+    >
+      {transmission}
+    </div>
+  </div>
+  <div class="flex flex-1 flex-col p-6">
+    <div class="mb-2 flex items-center justify-between">
+      <h3 class="text-xl font-bold text-text-main dark:text-white">{name}</h3>
+      <div class="flex items-center gap-1 text-yellow-500">
+        <Icon name="mdi:star" class="fill-current text-[18px]" />
+        <span class="text-sm font-bold text-text-main dark:text-white">{rating}</span>
+      </div>
+    </div>
+    <p class="mb-6 line-clamp-2 text-sm text-text-muted dark:text-gray-400">
+      {description}
+    </p>
+    <div
+      class="mt-auto flex items-center justify-between border-t border-gray-200 pt-4 dark:border-gray-700"
+    >
+      <div>
+        <span class="text-lg font-bold text-text-main dark:text-primary">${price}</span>
+        <span class="text-sm text-text-muted">/ day</span>
+      </div>
+      <button
+        class="rounded-full bg-text-main px-5 py-2 text-sm font-bold text-white transition-colors hover:bg-primary hover:text-text-main dark:bg-white dark:text-text-main dark:hover:bg-primary"
+      >
+        Rent Now
+      </button>
+    </div>
+  </div>
+</div>
