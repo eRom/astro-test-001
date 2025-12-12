@@ -1,0 +1,95 @@
+---
+const filters = ["All Eras", "1950s", "1960s", "1970s", "Convertible", "Muscle"];
+const cars = [
+    {
+        name: "1965 Porsche 911",
+        tag: "Luxury",
+        desc: "Flat-6 Engine • Manual • Silver",
+        price: 450,
+        image: "https://lh3.googleusercontent.com/aida-public/AB6AXuA6Fk6994qf0Ciky5H27lRPne4CRzDcrB0KGZ2q2lh-v5siOEnAbI2Av_-vrEshvgBSvCyjhZTHFCYDQ61b2PSGlmTkEL2i4_01f0WV5IsJC1e7ZrVEQLbI0bGJj4nHK9Aab-5ngNYN0pP6og6hisUucKfs5ljcXuQskWgjLbLCzdlnoXCmBxcHUSHPBgwjevLnN8Uks6hqK0lrckUg4k-ZR6Kjawr5KjMXdzZGq4Pziy2gAd_efG5__KBDvjRbnNbw38JUXGD9bhc"
+    },
+    {
+        name: "1959 Cadillac Eldorado",
+        tag: "Convertible",
+        desc: "V8 Engine • Automatic • Red",
+        price: 600,
+        image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAFtTy18-_hHUUCzvTKy5QlbWi91hIFNiSTgBwblGdRHfFe_qEZQxM6OLpdntmUWMck0hFnZREFdnle05NccNGaXmsQMnbVk7ujcicb0o7kyNencihf5HyGD4nHSmw_Dcda_r9fX1JEUyLMJYZfEN6kWSpPMBC0RKcQwWos4PmJXhDkj3JxYN4vSBNwNlAFhgRmQ9nEc7PzeQ-fEhahsUVEqqjc6PsteRK9Kv_aveF1UDXsBhT5b-6uSq5KqrPi_OaEOuhzdRfpY98"
+    },
+    {
+        name: "1970 Dodge Challenger",
+        tag: "Muscle",
+        desc: "V8 Hemi • Manual • Orange",
+        price: 380,
+        image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBZDT2f11fo0xz-w4mvlB3HzB3eDGHedEh9P3m3Flkn2DfoENpHKnbYC5VkCzCOCmDlQ7ya5xvaNCRq0fLFG-k-9zg1B33k_S2LYIYtH1rYUUHd6kwTt68B-l9-8Jyq-s5N1DLuZtWT0aPzB2YkjDCGiPqBZFDJJPAgydCe-lDbWoUy6hH880Yz0zmjjp7xdWPOvMTi5yQ-jqB6c21qiXMIZBd19j_rR_5hVUczrjnk0cJMmW-ka6goKPWpAXXBrZV5rXc8z0t_JQw"
+    },
+     {
+        name: "1967 Mustang Fastback",
+        tag: "Muscle",
+        desc: "V8 Engine • Manual • Green",
+        price: 380,
+        image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAz1tvQFs9k7JewM5LqKZ8Rpjrg1E8dmFOvdqS_xSa8_QxSZcdBl0NZxYb2OgY3IfYy3aO8HxkzPFBTV8-_4mrsaZo_J9DqM7bqDvIYkxRqwBi2A5axMPbs_sWfuHunvwAynjxPTFUXglwQwXyzNIIdMGPmKAXMxLmlw8oMfbau1mOBsiRsgQ7HQDkhVBMy5PDwSgsC-Z7z7iEJsNSN0Ub-xCMQpzji5puLysv0qzZRUj8RGAmRJCxY51Ak8nVlymPCEvXb0ZvMNh4"
+    },
+    {
+        name: "1961 Jaguar E-Type",
+        tag: "Sport",
+        desc: "Inline-6 • Manual • Red",
+        price: 550,
+        image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCzX_Jsaa1VZsXbs_o2l94Xq-XbhQRujTOaqC_Bu0ud8BRrukP4vjA3KTvHsLZiVI2eTkhoUHOqv4lBgm4HKklSF_CzWmc3Ti4Nsu_aqMHMmYYFJYY-LLPaaVxAO22zO8v52MAKzkSsLiW9YeAoNl8GBHFR73foskktIyrpeEYwmVxq4qorWYZqbTQ862FDYdk9swesmyW3o9SjR0slXS9iL_FopuI9kJrNUq8qZ-YX63Ek-KEmmioEkJGOGGTv9mNSQwlXLPME298"
+    },
+    {
+        name: "1963 Corvette Stingray",
+        tag: "Classic",
+        desc: "V8 Engine • Manual • Blue",
+        price: 420,
+        image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDUzCDEhSufcRZmGPDr55aDCpSlAS3qXc8s_3Nu6MAWPQeiBZ9_zbLwoz_UzmgdL-fkCWmILqKQTBRCM5DzTrr4wbzApOoUx2ErPq0du2wAaPhftoyRMHgT6O3slIGf4ZdYrdeWxa2T1qZPoCRyq56u1deIKNlvZ1N-mWwqYEYHNOOHP6jKwOt0JpBqtjNXaTP8UXuYuhY15oMsLbgY5nH220RcaMsI25wDM32PLhukElmONkg6iZfiQByIWVcWfpOGGmnkPJA2D08"
+    }
+];
+---
+
+<div class="flex flex-1 justify-center py-5 px-4 sm:px-10">
+    <div class="flex flex-col max-w-[1280px] w-full gap-8">
+        <!-- Filters & Section Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-black/5 dark:border-white/10 pb-6">
+            <div>
+                <h2 class="text-[#1c1c0d] dark:text-white text-3xl font-bold leading-tight tracking-[-0.015em] mb-4">Our Collection</h2>
+                <div class="flex gap-3 flex-wrap">
+                    {filters.map((filter, index) => (
+                        <button class={`group flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full pl-5 pr-5 transition-all text-sm font-medium leading-normal cursor-pointer ${index === 0 ? "bg-[#1c1c0d] text-white" : "bg-[#f4f4e6] dark:bg-white/10 hover:bg-primary/20 dark:hover:bg-primary/20 text-[#1c1c0d] dark:text-gray-200"}`}>
+                            <p>{filter}</p>
+                        </button>
+                    ))}
+                </div>
+            </div>
+            <div class="hidden md:flex items-center relative">
+                <span class="material-symbols-outlined absolute left-3 text-gray-500">search</span>
+                <input class="pl-10 pr-4 h-10 rounded-full bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 text-sm focus:outline-none focus:border-primary w-64" placeholder="Search fleet..." type="text"/>
+            </div>
+        </div>
+        <!-- Car Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {cars.map((car) => (
+                <div class="@container group cursor-pointer">
+                    <div class="flex flex-col h-full items-stretch justify-start rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 bg-white dark:bg-white/5 overflow-hidden">
+                        <div class="w-full bg-center bg-no-repeat aspect-[4/3] bg-cover group-hover:scale-105 transition-transform duration-500" style={`background-image: url("${car.image}");`}>
+                        </div>
+                        <div class="flex w-full grow flex-col items-stretch justify-between gap-4 p-5 relative z-10 bg-white dark:bg-[#2a2915]">
+                            <div>
+                                <div class="flex justify-between items-start mb-2">
+                                    <p class="text-[#1c1c0d] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">{car.name}</p>
+                                    <div class="bg-primary/20 text-[#1c1c0d] dark:text-yellow-200 text-xs font-bold px-2 py-1 rounded-md">{car.tag}</div>
+                                </div>
+                                <p class="text-gray-500 dark:text-gray-400 text-sm font-normal leading-normal">{car.desc}</p>
+                            </div>
+                            <div class="flex items-end gap-3 justify-between pt-2 border-t border-dashed border-gray-200 dark:border-white/10">
+                                <p class="text-[#9e9d47] dark:text-primary text-lg font-bold leading-normal">${car.price}<span class="text-xs text-gray-400 font-normal">/day</span></p>
+                                <button class="flex items-center justify-center overflow-hidden rounded-full h-9 px-5 bg-primary hover:bg-yellow-300 text-[#1c1c0d] text-sm font-bold leading-normal transition-colors cursor-pointer">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            ))}
+        </div>
+    </div>
+</div>

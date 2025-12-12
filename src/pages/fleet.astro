@@ -1,0 +1,22 @@
+---
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import FleetGrid from '../components/fleet/FleetGrid.astro';
+import FleetHero from '../components/fleet/FleetHero.astro';
+import Newsletter from '../components/fleet/Newsletter.astro';
+import TrustIndicators from '../components/fleet/TrustIndicators.astro';
+import Layout from '../layouts/main.astro';
+---
+
+<Layout content={{ title: "Vintage Drives - Fleet Collection" }}>
+	<div class="relative flex min-h-screen flex-col">
+		<Header />
+		<main class="flex-1">
+			<FleetHero />
+			<FleetGrid />
+            <TrustIndicators />
+            <Newsletter />
+		</main>
+		<Footer />
+	</div>
+</Layout>

@@ -1,7 +1,7 @@
 ---
 const links = [
-  { href: "#", label: "Home" },
-  { href: "#fleet", label: "Fleet" },
+  { href: "/", label: "Home" },
+  { href: "/fleet", label: "Fleet" },
   { href: "#how-it-works", label: "How it Works" },
   { href: "#reviews", label: "Reviews" },
 ];
@@ -13,7 +13,7 @@ const links = [
       <div class="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-text-main">
         <span class="material-symbols-outlined text-[20px]">directions_car</span>
       </div>
-      <span class="text-lg font-bold tracking-tight text-text-main dark:text-white">Vintage Rides</span>
+      <a href="/" class="text-lg font-bold tracking-tight text-text-main dark:text-white">Vintage Rides</a>
     </div>
     <nav class="hidden md:flex items-center gap-8">
       {links.map((link) => (
@@ -23,9 +23,9 @@ const links = [
       ))}
     </nav>
     <div class="flex items-center gap-4">
-      <button class="hidden md:flex h-10 items-center justify-center rounded-full bg-primary px-6 text-sm font-bold text-text-main transition-transform hover:scale-105 active:scale-95 cursor-pointer">
+      <a href="/fleet" class="hidden md:flex h-10 items-center justify-center rounded-full bg-primary px-6 text-sm font-bold text-text-main transition-transform hover:scale-105 active:scale-95 cursor-pointer">
         Book Now
-      </button>
+      </a>
       <!-- Mobile Menu Button -->
       <button class="flex h-10 w-10 items-center justify-center rounded-full md:hidden text-text-main dark:text-white hover:bg-black/5 dark:hover:bg-white/10 cursor-pointer">
         <span class="material-symbols-outlined">menu</span>
