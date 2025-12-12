@@ -34,7 +34,7 @@ You must adhere to the **"Islands Architecture"** paradigm:
     - ⚠️ `client:load` (Avoid unless content is "above the fold" and critical).
     - ⚠️ `client:only` (Use only if server-side rendering fails due to browser APIs).
 3.  **Performance:** Use the native `<Image />` component from `astro:assets` for all images to ensure optimization and CLS prevention.
-4. **Icon Usage:** Use the `astro-icon` component for all icons.
+4.  **Icon Usage:** Use the `astro-icon` component for all icons.
 
 ## 4. CODING STANDARDS
 

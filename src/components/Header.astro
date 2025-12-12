@@ -1,0 +1,49 @@
+---
+import { Icon } from 'astro-icon/components';
+---
+
+<header
+  class="sticky top-0 z-50 w-full border-b border-[#e5e5e0] bg-white/80 backdrop-blur-md dark:border-[#3a392a] dark:bg-[#23220f]/80"
+>
+  <div class="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center gap-2">
+      <div class="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-text-main">
+        <Icon name="mdi:directions-car" class="text-[20px]" />
+      </div>
+      <span class="text-lg font-bold tracking-tight text-text-main dark:text-white"
+        >Vintage Rides</span
+      >
+    </div>
+    <nav class="hidden items-center gap-8 md:flex">
+      <a
+        class="text-sm font-medium text-text-main transition-colors hover:text-primary dark:text-white dark:hover:text-primary"
+        href="#">Home</a
+      >
+      <a
+        class="text-sm font-medium text-text-main transition-colors hover:text-primary dark:text-white dark:hover:text-primary"
+        href="#fleet">Fleet</a
+      >
+      <a
+        class="text-sm font-medium text-text-main transition-colors hover:text-primary dark:text-white dark:hover:text-primary"
+        href="#how-it-works">How it Works</a
+      >
+      <a
+        class="text-sm font-medium text-text-main transition-colors hover:text-primary dark:text-white dark:hover:text-primary"
+        href="#reviews">Reviews</a
+      >
+    </nav>
+    <div class="flex items-center gap-4">
+      <button
+        class="hidden h-10 items-center justify-center rounded-full bg-primary px-6 text-sm font-bold text-text-main transition-transform hover:scale-105 active:scale-95 md:flex"
+      >
+        Book Now
+      </button>
+      <!-- Mobile Menu Button -->
+      <button
+        class="flex h-10 w-10 items-center justify-center rounded-full text-text-main hover:bg-black/5 dark:text-white dark:hover:bg-white/10 md:hidden"
+      >
+        <Icon name="mdi:menu" />
+      </button>
+    </div>
+  </div>
+</header>
